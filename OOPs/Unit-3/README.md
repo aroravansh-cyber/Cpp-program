@@ -1,10 +1,13 @@
-### Unit 3: Inheritance and Polymorphism
+# Unit 3: Inheritance and Polymorphism
 
-"C++" (https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
-"Kali Linux" (https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
-"GCC" (https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
-"GitHub" (https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
-"Status" (https://img.shields.io/badge/Status-Learning-orange)
+## Technologies & Tools
+
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
+![Kali Linux](https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
+![GCC](https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
+
+---
 
 ## Inheritance
 
@@ -39,4 +42,4 @@
 
 ---
 
-## Learning C++ through theory and practical implementation.
+**Learning C++ through theory and practical implementation.**

@@ -1,10 +1,13 @@
-### Unit 5: I/O System, File Handling, Namespaces and STL
+# Unit 5: I/O System, File Handling, Namespaces and STL
 
-"C++" (https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
-"Kali Linux" (https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
-"GCC" (https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
-"GitHub" (https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
-"Status" (https://img.shields.io/badge/Status-Learning-orange)
+## Technologies & Tools
+
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
+![Kali Linux](https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
+![GCC](https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
+
+---
 
 ## I/O System Basics
 
@@ -19,7 +22,7 @@
 ## Namespaces
 
 - Introduction to Namespaces
-- Standard Namespace ("std")
+- Standard Namespace (`std`)
 
 ## Standard Template Library (STL)
 
@@ -40,4 +43,4 @@
 
 ---
 
-## Learning C++ through theory and practical implementation.
+**Learning C++ through theory and practical implementation.**

@@ -1,10 +1,13 @@
-### Unit 2: Function Overloading, Constructors and Operator Overloading
+# Unit 2: Function Overloading, Constructors and Operator Overloading
 
-"C++" (https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
-"Kali Linux" (https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
-"GCC" (https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
-"GitHub" (https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
-"Status" (https://img.shields.io/badge/Status-Learning-orange)
+## Technologies & Tools
+
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
+![Kali Linux](https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
+![GCC](https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
+
+---
 
 ## Function Overloading and Constructors
 
@@ -22,7 +25,7 @@
 - Introduction to Operator Overloading
 - Creating Member Operator Functions
 - Operator Overloading Using Friend Functions
-- Overloading New and Delete
+- Overloading `new` and `delete`
 - Overloading Special Operators
 - Overloading Comma Operator
 
@@ -36,4 +39,4 @@
 
 ---
 
-## Learning C++ through theory and practical implementation.
+**Learning C++ through theory and practical implementation.**

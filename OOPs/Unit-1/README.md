@@ -1,10 +1,13 @@
-### Unit 1: Introduction to C++ and Object-Oriented Programming
+# Unit 1: Introduction to C++ and Object-Oriented Programming
 
-https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus
-"Kali Linux" (https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
-"GCC" (https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
-"GitHub" (https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
-"Status" (https://img.shields.io/badge/Status-Learning-orange)
+## Technologies & Tools
+
+![C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
+![Kali Linux](https://img.shields.io/badge/OS-Kali_Linux-black?logo=kalilinux)
+![GCC](https://img.shields.io/badge/Compiler-GCC-green?logo=gnu)
+![GitHub](https://img.shields.io/badge/Version_Control-GitHub-black?logo=github)
+
+---
 
 ## Introduction to C++
 
@@ -28,7 +31,7 @@ https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus
 - Arrays of Objects
 - Pointers to Objects
 - Type Checking
-- "this" Pointer
+- `this` Pointer
 - Pointers to Derived Types
 - Pointers to Class Members
 - References
@@ -51,4 +54,4 @@ https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus
 
 ---
 
-## Learning C++ through theory and practical implementation.
+**Learning C++ through theory and practical implementation.**
